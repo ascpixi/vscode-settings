@@ -1,0 +1,355 @@
+{
+    // Editor
+    "editor.fontFamily": "Cascadia Code",
+    "editor.fontSize": 17,
+    "editor.fontLigatures": true,
+    "editor.lineHeight": 1.7,
+
+    "editor.codeLensFontFamily": "Inter",
+    "editor.codeLensFontSize": 14,
+    "editor.inlayHints.fontFamily": "Inter",
+    "editor.inlayHints.fontSize": 14,
+    "editor.inlayHints.padding": true,
+    "editor.inlayHints.maximumLength": 18,
+
+    "editor.minimap.enabled": false,
+    "editor.stickyScroll.enabled": false,
+    "editor.guides.highlightActiveIndentation": false,
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+
+    "editor.inlineSuggest.enabled": true,
+    "editor.wordBasedSuggestions": "off",
+    "editor.quickSuggestions": {
+        "strings": true
+    },
+
+    "diffEditor.renderSideBySide": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+
+    // Theme
+    "workbench.colorTheme": "One Dark Pro",
+    "workbench.iconTheme": "vs-nomo-dark",
+
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                // Don't use italics or bold styles for anything (not even comments)
+                "scope": [
+                    "comment", "comment.block", "comment.block.documentation", "comment.line",
+
+                    "constant", "constant.character", "constant.character.escape",
+                    "constant.numeric", "constant.numeric.integer", "constant.numeric.float",
+                    "constant.numeric.hex", "constant.numeric.octal", "constant.other",
+                    "constant.regexp", "constant.rgb-value",
+
+                    "emphasis",
+
+                    "entity", "entity.name", "entity.name.class", "entity.name.function",
+                    "entity.name.method", "entity.name.section", "entity.name.selector",
+                    "entity.name.tag", "entity.name.type", "entity.other",
+                    "entity.other.attribute-name", "entity.other.inherited-class",
+
+                    "invalid", "invalid.deprecated", "invalid.illegal",
+
+                    "keyword", "keyword.control", "keyword.operator", "keyword.operator.new",
+                    "keyword.operator.assignment", "keyword.operator.arithmetic",
+                    "keyword.operator.logical", "keyword.other",
+
+                    "markup", "markup.bold", "markup.changed", "markup.deleted", "markup.heading",
+                    "markup.inline.raw", "markup.inserted", "markup.italic", "markup.list",
+                    "markup.list.numbered", "markup.list.unnumbered", "markup.other",
+                    "markup.quote", "markup.raw", "markup.underline", "markup.underline.link",
+
+                    "meta", "meta.block", "meta.cast", "meta.class", "meta.function",
+                    "meta.function-call", "meta.preprocessor", "meta.return-type",
+                    "meta.selector", "meta.tag", "meta.type.annotation", "meta.type",
+
+                    "punctuation.definition.string.begin", "punctuation.definition.string.end",
+                    "punctuation.separator", "punctuation.separator.continuation",
+                    "punctuation.terminator",
+
+                    "storage", "storage.modifier", "storage.type",
+
+                    "string", "string.interpolated", "string.other", "string.quoted",
+                    "string.quoted.double", "string.quoted.other", "string.quoted.single",
+                    "string.quoted.triple", "string.regexp", "string.unquoted",
+
+                    "strong",
+
+                    "support", "support.class", "support.constant", "support.function",
+                    "support.other", "support.type", "support.type.property-name",
+                    "support.variable",
+
+                    "variable", "variable.language", "variable.name", "variable.other",
+                    "variable.other.readwrite", "variable.parameter"
+                ],
+                "settings": {
+                    "fontStyle": ""
+                }
+            }
+        ],
+        "[One Dark Pro]": {
+            // We define some custom colors for specific tokens when using One Dark Pro.
+            "textMateRules": [
+                {
+                    "scope": "comment.documentation",
+                    "settings": { "foreground": "#5c6370" }
+                },
+                {
+                    "scope": "comment.documentation.name",
+                    "settings": { "foreground": "#7fbb61" }
+                },
+                {
+                    "scope": "keyword.operator.type.asserts.tsx",
+                    "settings": { "foreground": "#C678DD" }
+                }
+            ]
+        }
+    },
+    "editor.semanticTokenColorCustomizations": {
+        "rules": {
+            // Don't make "excluded code" hard to see, as in many cases said regions are
+            // still going to be executed in some environments. That code WILL be executed.
+            "excludedCode": { "foreground": "#808080" }
+        }
+    },
+    "better-comments.tags": [
+        {
+            "tag": "todo",
+            "color": "#FF8C00",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "throw new NotImplementedException()",
+            "color": "#FF8C00",
+            "strikethrough": false,
+            "underline": true,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        }
+    ],
+
+    // Window and workbench
+    "window.commandCenter": false,
+    "window.openFilesInNewWindow": "default",
+
+    "workbench.layoutControl.enabled": false,
+    "workbench.activityBar.location": "top",
+    "workbench.startupEditor": "none",
+
+    "workbench.editor.highlightModifiedTabs": true,
+    "workbench.editor.tabSizing": "shrink",
+    "workbench.editor.wrapTabs": true,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.chr": "default",
+        "*.svg": "default"
+    },
+
+    "explorer.compactFolders": false,
+    "update.showReleaseNotes": false,
+
+    // Files
+    "files.associations": {
+        "*.fsh": "glsl",
+        "*.vsh": "glsl",
+        "*.glsl": "glsl",
+        "*.inc": "nasm",
+        ".parcelrc": "json",
+        "*.c": "c",
+        "*.h": "c",
+        "*.asset": "yaml",
+        "*.mcmeta": "json",
+        "*.projitems": "xml",
+        "*.dsl": "asl",
+        "*.sql": "postgres"
+    },
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/CVS": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/__pycache__": true,
+        "**/*.olean": true,
+        "**/.idea": true,
+        "**/*.DotSettings": true
+    },
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/.hg/store/**": true,
+        "**/.dart_tool": true,
+        "**/node_modules/**": true
+    },
+
+    // Terminal
+    "terminal.integrated.scrollback": 10000,
+    "remote.autoForwardPortsSource": "hybrid",
+
+    // Security and telemetry
+    "security.workspace.trust.enabled": false,
+    "security.allowedUNCHosts": [
+        "wsl.localhost"
+    ],
+    "telemetry.telemetryLevel": "crash",
+    "redhat.telemetry.enabled": false,
+
+    // Git and GitHub
+    "git.openRepositoryInParentFolders": "always",
+    "git.autofetch": true,
+    "git.autoStash": true,
+    "git.confirmSync": false,
+    "git.enableSmartCommit": true,
+    "git.countBadge": "off",
+    "git.decorations.enabled": false,
+    "git.blame.statusBarItem.enabled": true,
+
+    "gitlens.codeLens.enabled": false,
+    "gitlens.currentLine.enabled": false,
+
+    "githubPullRequests.createOnPublishBranch": "never",
+    "github.codespaces.defaultExtensions": [
+        "GitHub.codespaces",
+        "GitHub.vscode-pull-request-github",
+        "kejun.markdown-alert",
+        "bradlc.vscode-tailwindcss",
+        "WakaTime.vscode-wakatime",
+        "redhat.vscode-xml",
+        "redhat.vscode-yaml"
+    ],
+
+    // LLMs and clawd
+    "github.copilot.enable": {
+        "*": false,
+        "ruby": true, // Ruby has horrible LSP for VSCode, so we use LLMs as a half-measure...
+        "erb": true
+    },
+    "accessibility.verbosity.inlineChat": false,
+    "claudeCode.preferredLocation": "panel",
+
+    // .NET
+    "dotnet.backgroundAnalysis.compilerDiagnosticsScope": "openFiles",
+    "FSharp.suggestGitignore": false,
+
+    // JavaScript and TypeScript
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+
+    // Web (CSS, Vue, Svelte, SVG)
+    "tailwindCSS.includeLanguages": {
+        "html": "html",
+        "javascript": "javascript",
+        "css": "css",
+        "html.erb": "html"
+    },
+    "tailwindCSS.experimental.classRegex": [
+        "\\bclass:\\s*'([^']*)'",
+        "\\bclass:\\s*\"([^\"]*)\""
+    ],
+
+    "svelte.enable-ts-plugin": true,
+    "[vue]": {
+        "editor.defaultFormatter": "Vue.volar"
+    },
+
+    "svg.preview.mode": "img",
+    "[svg]": {
+        "editor.defaultFormatter": "jock.svg"
+    },
+
+    // Python
+    "python.analysis.typeCheckingMode": "basic",
+
+    // Ruby
+    "rubyLsp.erbSupport": true,
+    "[ruby]": {
+        "editor.defaultFormatter": "Shopify.ruby-lsp",
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.tabCompletion": "on",
+        "editor.wordSeparators": "`~@#$%^&*()-=+[{]}\\|;:'\",.<>/",
+        "editor.semanticHighlighting.enabled": true,
+        "editor.defaultColorDecorators": "never",
+        "github.copilot.nextEditSuggestions.enabled": true
+    },
+
+    // Rust
+    "rust-analyzer.inlayHints.parameterHints.enable": false,
+    "[rust]": {
+        // rust-analyzer can only analyze files after they're saved, so we do exclusively
+        // auto-save Rust source files
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 500
+    },
+
+    // C, C++ and assembly
+    "C_Cpp.intelliSenseUpdateDelay": 500,
+    "C_Cpp.clang_format_fallbackStyle": "LLVM",
+    "C_Cpp.vcFormat.indent.caseLabels": true,
+    "C_Cpp.codeAnalysis.runAutomatically": true,
+    "C_Cpp.codeAnalysis.updateDelay": 500,
+    "C_Cpp.codeAnalysis.clangTidy.enabled": true,
+    "C_Cpp.codeAnalysis.clangTidy.checks.enabled": [
+        "clang-diagnostic-*",
+        "clang-analyzer-*",
+        "modernize-*",
+        "bugprone-*"
+    ],
+    "C_Cpp.codeAnalysis.clangTidy.checks.disabled": [
+        "bugprone-easily-swappable-parameters",
+        "clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+        "modernize-macro-to-enum"
+    ],
+    "[c]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        // Same issue as with Rust, clang-tidy only analyzes after we save
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 500
+    },
+    "cmake.pinnedCommands": [
+        "workbench.action.tasks.configureTaskRunner",
+        "workbench.action.tasks.runTask"
+    ],
+
+    "nasm.checkOnType": true,
+    "nasm.outputFormat": "elf64",
+
+    // GLSL
+    "glsl-analyzer.path": "c:\\Users\\asc\\AppData\\Roaming\\Code\\User\\globalStorage\\nolanderc.glsl-analyzer\\glsl_analyzer_install\\bin\\glsl_analyzer.exe",
+    "[glsl]": {
+        "editor.defaultFormatter": "xaver.clang-format"
+    },
+
+    // XML and YAML
+    "xml.server.vmargs": "-Xmx256M",
+    "xml.validation.schema.enabled": "never",
+    "xml.fileAssociations": [
+        {
+            // This gives us proper IntelliSense in .NET build files
+            "pattern": "**/*.{csproj,props,shproj,projitems}",
+            "systemId": "https://raw.githubusercontent.com/ascpixi/msbuild-xsd/main/Microsoft.Build.xsd"
+        }
+    ],
+    "[yaml]": {
+        "editor.defaultFormatter": "redhat.vscode-yaml"
+    },
+
+    // Markdown
+    "[markdown]": {
+        "editor.wordWrap": "on"
+    }
+}
